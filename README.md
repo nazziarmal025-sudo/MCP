@@ -31,7 +31,9 @@ Streamlit UI
 ### 1) Create & activate a virtual environment
 
 **Windows (PowerShell)**
+
 py -m venv .venv
+
 .\.venv\Scripts\Activate.ps1
 
 pip install -r requirements.txt
@@ -39,12 +41,17 @@ pip install -r requirements.txt
 
 # .env 
 TAVILY_API_KEY=your_tavily_key_here
+
 MCP_HOST=127.0.0.1
+
 MCP_PORT=8001
 
 # optional
+
 HUGGINGFACEHUB_API_TOKEN=hf_xxx
+
 HF_REPO_ID=xxxxxxxxxxxxxxxxxxx
+
 
 **Terminal 1 — Start the MCP server**
 
