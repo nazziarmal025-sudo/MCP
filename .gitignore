@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Env vars (never commit secrets)
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*.log
+.idea/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
